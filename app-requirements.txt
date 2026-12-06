@@ -1,0 +1,35 @@
+
+# Frontend
+gradio
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# RAG Pipeline
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-ollama
+chromadb
+
+# Embeddings and AI
+sentence-transformers
+
+# PDF and Image Processing
+pymupdf
+pillow
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Utilities
+python-dotenv
+requests

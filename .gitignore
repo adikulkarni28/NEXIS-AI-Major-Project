@@ -351,3 +351,53 @@ cython_debug/
 .pixi
 *.egg-info
 
+
+# NEXIS AI - Local databases and private data
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/chroma_db/
+database/users.db
+database/chat_history.db
+
+# Uploaded documents
+uploads/*
+!uploads/.gitkeep
+
+# Editor history
+.history/
+
+# Local application secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+
+# NEXIS AI - Local databases and private data
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/chroma_db/
+database/users.db
+database/chat_history.db
+
+# Uploaded documents
+uploads/*
+!uploads/.gitkeep
+
+# Editor history
+.history/
+
+# Local application secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+__pycache__/
